@@ -11,4 +11,4 @@ Welcome to the 2020ossClass wiki!
 **Bold체**
 
 _Italic체_
-
+![내그림](https://github.com/hongsam123/2020ossClass/raw/master/KakaoTalk_20201020_010113292.jpg)
