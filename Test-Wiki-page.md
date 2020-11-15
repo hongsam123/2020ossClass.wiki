@@ -8,11 +8,10 @@ Welcome to the 2020ossClass wiki!
 ## Header2
 # Header1
 
+`Code highlight`
+
 ***
-
 **Bold체**
-
-'Code printf("Hello world");'
 
 _Italic체_
 ***
